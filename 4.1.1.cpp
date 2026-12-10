@@ -1,27 +1,23 @@
 #include <iostream>
 using namespace std;
-
 class Calculator
 {
-public:
-    float add(float x, float y)
-    {
-        return x + y;
-    }
-
-    float add(float x, float y, float z)
-    {
-        return x + y + z;
-    }
+	private:
+	int num;
+	public:
+	float mul(float l,float b)
+	{
+		return l*b;
+	}
+	float mul(float r)
+	{
+		return 3.14*r*r;;
+	}
 };
-
 int main()
 {
-    Calculator cal;
-
-    cout << "The addition is: " << cal.add(3, 7) << endl;
-
-    cout << "The addition is: " << cal.add(2, 3, 7) << endl;
-
-    return 0;
+	Calculator cal;
+	cout<<"The Area is: "<<cal.mul(5,5)<<endl;
+	cout<<"The 2nd Area is: "<<cal.mul(5)<<endl;
+	return 0;
 }

@@ -1,31 +1,26 @@
 #include <iostream>
 using namespace std;
-
 class Person
 {
-public:
-    void walk()
-    {
-        cout << "The person is walking:" << endl;
-    }
+	public:
+	void walk()
+	{
+	cout<<"The person is walking"<<endl;
+	}
 };
-
-class Student : public Person
+class Student:public Person
 {
-public:
-    void walk()
-    {
-        cout << "The student is walking:" << endl;
-    }
+	public:
+	void walk()
+	{
+	cout<<"The Person is walking"<<endl;
+	}
 };
-
 int main()
 {
-    Person per;
-    per.walk();
-
-    Student std;
-    std.walk();
-
-    return 0;
+	Student std;
+	Person per;
+	std.walk();
+	per.walk();
+	return 0;
 }
